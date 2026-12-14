@@ -1,0 +1,6 @@
+{
+  "name": "RUGS & REST",
+  "description": "RUGS & REST — Crafted with Care. Designed to Belong. Discover thoughtfully crafted rugs and carpets that bring warmth, character and timeless elegance to every space.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
