@@ -1,4 +1,4 @@
-import {AlertCircle, CheckCircle2, ChevronDown, ChevronUp} from 'lucide-react';
+import {AlertCircle, CheckCircle2} from 'lucide-react';
 import {useEffect, useState, type FormEvent} from 'react';
 import {RUG_PRODUCTS} from '../data/catalog';
 import type {PageRoute, QuotePrefill} from '../types';
@@ -49,7 +49,6 @@ export function QuotePage({prefill, onNavigate}: QuotePageProps) {
   const [submitError, setSubmitError] = useState<string>('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState<SubmissionResult | null>(null);
-  const [showSheetsGuide, setShowSheetsGuide] = useState(false);
 
   useEffect(() => {
     if (!prefill) return;
@@ -453,29 +452,6 @@ export function QuotePage({prefill, onNavigate}: QuotePageProps) {
           </button>
         </div>
       </form>
-
-      <div className="mt-12 bg-[#F6F4F0]">
-        <button
-          type="button"
-          onClick={() => setShowSheetsGuide((prev) => !prev)}
-          aria-expanded={showSheetsGuide}
-          className="flex min-h-[46px] w-full items-center justify-between px-6 py-3.5 text-left text-xs font-medium tracking-[0.1em] uppercase text-[#1A1918]"
-        >
-          <span>Google Sheets Enquiry Sync Readiness</span>
-          {showSheetsGuide ? (
-            <ChevronUp className="h-4 w-4" aria-hidden="true" />
-          ) : (
-            <ChevronDown className="h-4 w-4" aria-hidden="true" />
-          )}
-        </button>
-        {showSheetsGuide && (
-          <div className="border-t border-[#E5E1D8] px-6 py-4 text-sm leading-relaxed text-[#66615B]">
-            Submitted quotations are validated and saved directly on the server before confirmation.
-            Configure <code className="bg-white px-1.5 py-0.5 text-xs">GOOGLE_SHEETS_WEBHOOK_URL</code>{' '}
-            in the server environment to mirror incoming enquiries automatically into Google Sheets.
-          </div>
-        )}
-      </div>
     </div>
   );
 }

@@ -47,14 +47,14 @@ export function CollectionsPage({
               {selectedCategory === 'All' ? 'Collections & Catalogue' : selectedCategory}
             </h1>
             <p className="mt-3 text-base leading-relaxed text-[#66615B]">
-              Explore handcrafted rugs across thirteen signature collections, tailored for custom
+              Explore handcrafted designs across thirteen signature collections, tailored for custom
               dimensions, material preferences, and wholesale enquiries.
             </p>
           </div>
 
           <div className="w-full lg:w-80">
             <label htmlFor="catalogue-search" className="sr-only">
-              Search rugs and carpets
+              Search collections and designs
             </label>
             <div className="relative">
               <Search
@@ -76,7 +76,7 @@ export function CollectionsPage({
         {/* Clean Uncluttered Category Navigation */}
         <div
           role="tablist"
-          aria-label="Filter by rug collection"
+          aria-label="Filter by collection"
           className="mt-8 flex flex-wrap gap-x-5 gap-y-2.5"
         >
           <button
@@ -117,9 +117,9 @@ export function CollectionsPage({
       {/* Borderless Gallery Product Grid */}
       {filteredProducts.length === 0 ? (
         <div className="my-16 bg-[#F6F4F0] p-12 text-center">
-          <p className="font-serif text-2xl font-medium text-[#1A1918]">No matching rugs found</p>
+          <p className="font-serif text-2xl font-medium text-[#1A1918]">No matching designs found</p>
           <p className="mt-2 text-sm text-[#66615B]">
-            Reset your filters or request a custom rug specification tailored to your project.
+            Reset your filters or request a custom specification tailored to your project.
           </p>
           <div className="mt-6 flex justify-center gap-4">
             <button

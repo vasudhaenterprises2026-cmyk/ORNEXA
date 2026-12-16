@@ -1,3 +1,4 @@
+import {BrandLogo} from './BrandLogo';
 import type {PageRoute} from '../types';
 
 interface FooterProps {
@@ -17,9 +18,10 @@ export function Footer({onNavigate, onOpenCatalogueAll}: FooterProps) {
                 e.preventDefault();
                 onNavigate('home');
               }}
-              className="inline-block font-serif text-2xl font-semibold tracking-[0.16em] text-[#1A1918] hover:text-[#66615B] transition-colors"
+              aria-label="ORNEXA Home"
+              className="inline-block transition-opacity hover:opacity-80"
             >
-              ORNEXA
+              <BrandLogo variant="lockup" className="w-40" />
             </a>
             <p className="font-serif text-lg italic text-[#4A4640]">
               Crafted with Care. Designed to Belong.
@@ -37,8 +39,65 @@ export function Footer({onNavigate, onOpenCatalogueAll}: FooterProps) {
                   ornexarugs@gmail.com
                 </a>
               </p>
+              <div className="space-y-1 text-xs text-[#4A4640] tabular-nums">
+                <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                  <a
+                    href="tel:+919619001111"
+                    className="text-sm font-medium hover:text-[#1A1918] underline decoration-[#D4CFC7] underline-offset-4 transition-colors"
+                  >
+                    +91 9619001111
+                  </a>
+                  <span className="text-[#8A8177]">
+                    (
+                    <a
+                      href="tel:+919619001111"
+                      className="hover:text-[#1A1918] underline decoration-[#D4CFC7] underline-offset-2"
+                    >
+                      Call
+                    </a>
+                    {' · '}
+                    <a
+                      href="https://wa.me/919619001111?text=Hello%20ORNEXA%2C%20I%20would%20like%20to%20discuss%20an%20enquiry."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:text-[#1A1918] underline decoration-[#D4CFC7] underline-offset-2"
+                    >
+                      WhatsApp
+                    </a>
+                    )
+                  </span>
+                </p>
+                <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                  <a
+                    href="tel:+919115156666"
+                    className="text-sm font-medium hover:text-[#1A1918] underline decoration-[#D4CFC7] underline-offset-4 transition-colors"
+                  >
+                    +91 9115156666
+                  </a>
+                  <span className="text-[#8A8177]">
+                    (
+                    <a
+                      href="tel:+919115156666"
+                      className="hover:text-[#1A1918] underline decoration-[#D4CFC7] underline-offset-2"
+                    >
+                      Call
+                    </a>
+                    {' · '}
+                    <a
+                      href="https://wa.me/919115156666?text=Hello%20ORNEXA%2C%20I%20would%20like%20to%20discuss%20an%20enquiry."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:text-[#1A1918] underline decoration-[#D4CFC7] underline-offset-2"
+                    >
+                      WhatsApp
+                    </a>
+                    )
+                  </span>
+                </p>
+              </div>
               <p className="max-w-sm text-xs leading-relaxed text-[#66615B]">
-                Acharaya Complex, 2nd Floor, ICICI Bank, Chembur, Mumbai 400072, India
+                Acharaya Commercial Complex, 2nd Floor, Office No. 225, Near ICICI Bank, Chembur,
+                Mumbai 400074, India
               </p>
             </div>
           </div>
@@ -156,13 +215,7 @@ export function Footer({onNavigate, onOpenCatalogueAll}: FooterProps) {
 
         <div className="mt-14 flex flex-col gap-3 border-t border-[#E5E1D8] pt-8 text-xs text-[#66615B] sm:flex-row sm:items-center sm:justify-between">
           <p>&copy; {new Date().getFullYear()} ORNEXA. All rights reserved.</p>
-          <p>International Rug &amp; Carpet Collection Showcase</p>
-        </div>
-
-        {/* Discreet Origin & Distribution Notice at the Very Bottom */}
-        <div className="mt-6 border-t border-[#EAE7E0] pt-5 text-[11px] leading-relaxed text-[#8A8177]">
-          <p>Manufactured in Bhadohi, Uttar Pradesh, India.</p>
-          <p>Distribution Company: ONKAR WORLD TRADE LLP, India.</p>
+          <p>Crafted with Care. Designed to Belong.</p>
         </div>
       </div>
     </footer>

@@ -9,19 +9,19 @@ export type PageRoute =
   | 'terms';
 
 export type CollectionCategory =
-  | 'Wool Rugs'
-  | 'Hand-Knotted Rugs'
-  | 'Hand-Tufted Rugs'
-  | 'Modern Rugs'
-  | 'Traditional Rugs'
-  | 'Contemporary Rugs'
-  | 'Cotton Rugs'
-  | 'Jute Rugs'
-  | 'Natural Fibre Rugs'
-  | 'Flatweave Rugs'
-  | 'Geometric Rugs'
-  | 'Custom Rugs'
-  | 'Luxury Hotel Carpets';
+  | 'Wool'
+  | 'Hand-Knotted'
+  | 'Hand-Tufted'
+  | 'Modern'
+  | 'Traditional'
+  | 'Contemporary'
+  | 'Cotton'
+  | 'Jute'
+  | 'Natural Fibre'
+  | 'Flatweave'
+  | 'Geometric'
+  | 'Custom'
+  | 'Luxury Hotel';
 
 export interface CollectionMeta {
   name: CollectionCategory;

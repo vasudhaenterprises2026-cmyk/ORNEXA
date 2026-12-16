@@ -134,10 +134,11 @@ async function startServer() {
         process.env.PUBLIC_BUSINESS_EMAIL_PLACEHOLDER?.trim() || 'ornexarugs@gmail.com',
       officeAddressDisplay:
         process.env.PUBLIC_OFFICE_ADDRESS?.trim() ||
-        'Acharaya Complex, 2nd Floor, ICICI Bank, Chembur, Mumbai 400072, India',
+        'Acharaya Commercial Complex, 2nd Floor, Office No. 225, Near ICICI Bank, Chembur, Mumbai 400074, India',
+      phoneNumbersDisplay:
+        process.env.PUBLIC_PHONE_NUMBERS?.trim() || '9619001111 / 9115156666',
       whatsappDisplay:
-        process.env.PUBLIC_WHATSAPP_PLACEHOLDER?.trim() ||
-        'WhatsApp Placeholder — Configure Official ORNEXA WhatsApp',
+        process.env.PUBLIC_WHATSAPP_PLACEHOLDER?.trim() || '9619001111 / 9115156666',
       googleSheetsEnabled: Boolean(parseGoogleSheetsWebhook(process.env.GOOGLE_SHEETS_WEBHOOK_URL)),
     });
   });

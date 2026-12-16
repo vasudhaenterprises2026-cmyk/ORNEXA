@@ -78,85 +78,85 @@ export const IMAGES = {
 } as const;
 
 export const COLLECTION_CATEGORIES: CollectionCategory[] = [
-  'Wool Rugs',
-  'Hand-Knotted Rugs',
-  'Hand-Tufted Rugs',
-  'Modern Rugs',
-  'Traditional Rugs',
-  'Contemporary Rugs',
-  'Cotton Rugs',
-  'Jute Rugs',
-  'Natural Fibre Rugs',
-  'Flatweave Rugs',
-  'Geometric Rugs',
-  'Custom Rugs',
-  'Luxury Hotel Carpets',
+  'Wool',
+  'Hand-Knotted',
+  'Hand-Tufted',
+  'Modern',
+  'Traditional',
+  'Contemporary',
+  'Cotton',
+  'Jute',
+  'Natural Fibre',
+  'Flatweave',
+  'Geometric',
+  'Custom',
+  'Luxury Hotel',
 ];
 
 export const COLLECTION_CARDS: CollectionMeta[] = [
   {
-    name: 'Wool Rugs',
-    subtitle: 'Rich tonal handloom, Indo-Oushak, and carved wool carpets crafted for refined interiors.',
+    name: 'Wool',
+    subtitle: 'Rich tonal handloom, Indo-Oushak, and carved wool weaves crafted for refined interiors.',
     image: IMAGES.oushakSageIvory,
   },
   {
-    name: 'Hand-Knotted Rugs',
-    subtitle: 'Classical medallion, Tabriz, Heriz, and heirloom floral carpets with intricate detail.',
+    name: 'Hand-Knotted',
+    subtitle: 'Classical medallion, Tabriz, Heriz, and heirloom floral pieces with intricate detail.',
     image: IMAGES.tabrizNavyCrimson,
   },
   {
-    name: 'Hand-Tufted Rugs',
-    subtitle: 'Contoured floral, botanical, geometric, and damask pile rugs including RR-series designs.',
+    name: 'Hand-Tufted',
+    subtitle: 'Contoured floral, botanical, geometric, and damask designs including RR-series.',
     image: IMAGES.modern01,
   },
   {
-    name: 'Modern Rugs',
+    name: 'Modern',
     subtitle: 'Sculpted organic curves, architectural colour blocks, and vibrant contemporary weaves.',
     image: IMAGES.modern03,
   },
   {
-    name: 'Traditional Rugs',
+    name: 'Traditional',
     subtitle: 'Timeless botanical medallions, bird tapestries, ogee lattices, and oval heritage pieces.',
     image: IMAGES.camelPowderblue,
   },
   {
-    name: 'Contemporary Rugs',
+    name: 'Contemporary',
     subtitle: 'Gradated ombre textures, solid handloom palettes, and architectural framed compositions.',
     image: IMAGES.handloomRoom,
   },
   {
-    name: 'Cotton Rugs',
-    subtitle: 'Loom-woven desert kilims, fringed ombre weaves, and lightweight handloom rugs.',
+    name: 'Cotton',
+    subtitle: 'Loom-woven desert kilims, fringed ombre weaves, and lightweight handloom textiles.',
     image: IMAGES.kilimDesert,
   },
   {
-    name: 'Jute Rugs',
-    subtitle: 'Braided oval, scalloped rectangular, half-moon, and openwork circular jute rugs.',
+    name: 'Jute',
+    subtitle: 'Braided oval, scalloped rectangular, half-moon, and openwork circular silhouettes.',
     image: IMAGES.juteOval,
   },
   {
-    name: 'Natural Fibre Rugs',
+    name: 'Natural Fibre',
     subtitle: 'Tactile plant-fibre weaves spanning braided jute, bouclé diamond trellis, and basketweave.',
     image: IMAGES.juteIvoryTrellisRoom,
   },
   {
-    name: 'Flatweave Rugs',
+    name: 'Flatweave',
     subtitle: 'Fringed dhurries, ombre gradations, desert kilims, and low-profile woven bands.',
     image: IMAGES.juteDiamondRoom,
   },
   {
-    name: 'Geometric Rugs',
+    name: 'Geometric',
     subtitle: 'Isometric cubes, checkerboard borders, labyrinth frets, and mineral diamond lattices.',
     image: IMAGES.modern11,
   },
   {
-    name: 'Custom Rugs',
-    subtitle: 'Shaped floral silhouettes, scalloped trims, and tonal carpets tailored to project specs.',
+    name: 'Custom',
+    subtitle: 'Shaped floral silhouettes, scalloped trims, and tonal weaves tailored to project specs.',
     image: IMAGES.modern06,
   },
   {
-    name: 'Luxury Hotel Carpets',
-    subtitle: 'Grand corridor runners, damask ogee carpets, and solid handloom hospitality programmes.',
+    name: 'Luxury Hotel',
+    subtitle: 'Grand corridor runners, damask ogee designs, and solid handloom hospitality programmes.',
     image: IMAGES.hotelRunnerCorridor,
   },
 ];
@@ -168,9 +168,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-con-01',
     slug: 'handloom-tonal-carpet-series',
-    name: 'Handloom Tonal Carpet Series (Options 1–8)',
-    category: 'Contemporary Rugs',
-    categories: ['Wool Rugs', 'Cotton Rugs', 'Custom Rugs', 'Luxury Hotel Carpets'],
+    name: 'Handloom Tonal Series (Options 1–8)',
+    category: 'Contemporary',
+    categories: ['Wool', 'Cotton', 'Custom', 'Luxury Hotel'],
     designCode: 'Handloom Carpet — Design Options 1–8',
     shortDescription:
       'Eight richly striated solid tonal handloom options spanning Rust Brown, Terracotta, Sand Beige, Olive Green, Chocolate, Charcoal, Indigo, and Silver.',
@@ -201,9 +201,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-con-02',
     slug: 'terracotta-ombre-textured-rug',
-    name: 'Terracotta Sunset Ombre Flatweave Rug',
-    category: 'Contemporary Rugs',
-    categories: ['Flatweave Rugs', 'Wool Rugs', 'Natural Fibre Rugs'],
+    name: 'Terracotta Sunset Ombre Flatweave',
+    category: 'Contemporary',
+    categories: ['Flatweave', 'Wool', 'Natural Fibre'],
     shortDescription:
       'Warm woven gradation transitioning seamlessly from baked terracotta amber to creamy sandstone beige with stitched border.',
     fullDescription:
@@ -227,9 +227,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-con-03',
     slug: 'sage-ombre-fringed-dhurrie-rug',
-    name: 'Sage Meadow Ombre Fringed Rug',
-    category: 'Contemporary Rugs',
-    categories: ['Flatweave Rugs', 'Cotton Rugs', 'Natural Fibre Rugs', 'Wool Rugs'],
+    name: 'Sage Meadow Ombre Fringed',
+    category: 'Contemporary',
+    categories: ['Flatweave', 'Cotton', 'Natural Fibre', 'Wool'],
     shortDescription:
       'Botanical forest sage fading gently into pale mist green, finished with hand-knotted natural cotton warp fringes.',
     fullDescription:
@@ -258,9 +258,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-01',
     slug: 'terracotta-sage-ribbed-modern-rug',
-    name: 'Terracotta & Sage Ribbed Modern Rug',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Geometric Rugs', 'Wool Rugs'],
+    name: 'Terracotta & Sage Ribbed',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Geometric', 'Wool'],
     shortDescription:
       'Architectural blocks and ribbed ivory arcs paired with sage green, mustard gold, blush, and terracotta.',
     fullDescription:
@@ -286,9 +286,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-02',
     slug: 'mid-century-arch-block-modern-rug',
-    name: 'Mid-Century Arch Block Modern Rug',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Contemporary Rugs', 'Geometric Rugs'],
+    name: 'Mid-Century Arch Block',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Contemporary', 'Geometric'],
     shortDescription:
       'Playful rounded arches and geometric colour blocks in rust red, burnt orange, ochre, sage, and cream.',
     fullDescription:
@@ -313,9 +313,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-03',
     slug: 'coastal-slate-ochre-channel-modern-rug',
-    name: 'Coastal Slate & Ochre Channel Modern Rug',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Geometric Rugs'],
+    name: 'Coastal Slate & Ochre Channel',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Geometric'],
     shortDescription:
       'Linear channel-carved curves pairing coastal slate blue, forest pine, ochre gold, and warm ivory.',
     fullDescription:
@@ -340,9 +340,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-04',
     slug: 'eucalyptus-rounded-square-modern-rug',
-    name: 'Eucalyptus Rounded Square Modern Rug',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Contemporary Rugs', 'Geometric Rugs'],
+    name: 'Eucalyptus Rounded Square',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Contemporary', 'Geometric'],
     shortDescription:
       'Interlocking rounded-square frames in misty eucalyptus green, charcoal slate, warm stone, and ivory.',
     fullDescription:
@@ -366,9 +366,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-05',
     slug: 'meadow-wave-contoured-modern-rug',
-    name: 'Meadow Wave Contoured Modern Rug',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Custom Rugs', 'Contemporary Rugs'],
+    name: 'Meadow Wave Contoured',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Custom', 'Contemporary'],
     shortDescription:
       'Organic free-form undulating edge framed in sand cream over layered sage and moss green fields.',
     fullDescription:
@@ -392,9 +392,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-06',
     slug: 'lotus-bloom-sculpted-floral-modern-rug',
-    name: 'Lotus Bloom Sculpted Floral Modern Rug',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Custom Rugs'],
+    name: 'Lotus Bloom Sculpted Floral',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Custom'],
     shortDescription:
       'Shaped layered petal silhouette hand-carved in terracotta, petrol teal, sage, mustard, and ivory.',
     fullDescription:
@@ -420,9 +420,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-07',
     slug: 'sunburst-medallion-modern-floral-rug',
-    name: 'Sunburst Medallion Modern Floral Rug',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Contemporary Rugs'],
+    name: 'Sunburst Medallion Floral',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Contemporary'],
     shortDescription:
       'Overlapping stylised floral medallions in slate charcoal, copper bronze, silver grey, and cream.',
     fullDescription:
@@ -447,9 +447,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-08',
     slug: 'prism-radiance-multi-hue-modern-rug',
-    name: 'Prism Radiance Multi-Hue Modern Rug',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Contemporary Rugs'],
+    name: 'Prism Radiance Multi-Hue',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Contemporary'],
     shortDescription:
       'Vibrant concentric petal geometry bursting with ruby, magenta, amber, turquoise, and cobalt tones.',
     fullDescription:
@@ -474,9 +474,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-09',
     slug: 'botanical-frond-modern-rug-rr-106',
-    name: 'Botanical Frond Modern Rug (RR-106)',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Contemporary Rugs'],
+    name: 'Botanical Frond (RR-106)',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Contemporary'],
     designCode: 'Design No. RR-106',
     shortDescription:
       'Oversized palm frond line-work in olive green and natural ivory (Design No. RR-106).',
@@ -499,9 +499,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-10',
     slug: 'abstract-canopy-modern-rug-rr-123',
-    name: 'Abstract Canopy Modern Rug (RR-123)',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Contemporary Rugs'],
+    name: 'Abstract Canopy (RR-123)',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Contemporary'],
     designCode: 'Design No. RR-123',
     shortDescription:
       'Painterly collage of cobalt foliage, terracotta, blush, ochre, and sage forms (Design No. RR-123).',
@@ -528,9 +528,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-11',
     slug: 'isometric-cube-modern-rug-rr-131',
-    name: 'Isometric Cube Modern Rug (RR-131)',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Geometric Rugs'],
+    name: 'Isometric Cube (RR-131)',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Geometric'],
     designCode: 'Design No. RR-131',
     shortDescription:
       'Dimensional isometric cube geometry in teal, graphite grey, silver, and citron yellow (Design No. RR-131).',
@@ -556,9 +556,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-12',
     slug: 'ikat-rose-apricot-abstract-modern-rug',
-    name: 'Ikat Rose & Apricot Abstract Modern Rug',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Contemporary Rugs'],
+    name: 'Ikat Rose & Apricot Abstract',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Contemporary'],
     shortDescription:
       'Soft painterly ikat-inspired motifs in coral rose, warm apricot, and taupe on an oatmeal ground.',
     fullDescription:
@@ -582,9 +582,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-13',
     slug: 'woodland-bark-abstract-modern-rug',
-    name: 'Woodland Bark Abstract Modern Rug',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Contemporary Rugs'],
+    name: 'Woodland Bark Abstract',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Contemporary'],
     shortDescription:
       'Vertical organic brush strokes in moss green, warm bronze, obsidian black, and parchment cream.',
     fullDescription:
@@ -608,9 +608,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-mod-14',
     slug: 'ogee-mosaic-diamond-modern-rug',
-    name: 'Ogee Mosaic Diamond Modern Rug',
-    category: 'Modern Rugs',
-    categories: ['Hand-Tufted Rugs', 'Geometric Rugs'],
+    name: 'Ogee Mosaic Diamond',
+    category: 'Modern',
+    categories: ['Hand-Tufted', 'Geometric'],
     shortDescription:
       'Carved undulating ogee tiles in dusty blue, warm amber, plum taupe, and sunlit gold.',
     fullDescription:
@@ -638,9 +638,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-jut-01',
     slug: 'golden-braid-oval-lace-jute-rug',
-    name: 'Golden Braid Oval Lace-Border Jute Rug',
-    category: 'Jute Rugs',
-    categories: ['Natural Fibre Rugs', 'Flatweave Rugs', 'Custom Rugs'],
+    name: 'Golden Braid Oval Lace-Border',
+    category: 'Jute',
+    categories: ['Natural Fibre', 'Flatweave', 'Custom'],
     shortDescription:
       'Hand-braided natural golden jute in a soft oval silhouette framed by an openwork crochet-looped edge.',
     fullDescription:
@@ -664,9 +664,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-jut-02',
     slug: 'sunlit-openwork-round-jute-rug',
-    name: 'Sunlit Openwork Medallion Round Jute Rug',
-    category: 'Jute Rugs',
-    categories: ['Natural Fibre Rugs', 'Custom Rugs'],
+    name: 'Sunlit Openwork Medallion Round',
+    category: 'Jute',
+    categories: ['Natural Fibre', 'Custom'],
     shortDescription:
       'Circular braided jute mandala featuring concentric openwork rings, coiled rosettes, and looped fringe rim.',
     fullDescription:
@@ -686,9 +686,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-jut-03',
     slug: 'herringbone-basketweave-jute-rug',
-    name: 'Herringbone Basketweave Natural Jute Rug',
-    category: 'Jute Rugs',
-    categories: ['Natural Fibre Rugs', 'Flatweave Rugs'],
+    name: 'Herringbone Basketweave Natural',
+    category: 'Jute',
+    categories: ['Natural Fibre', 'Flatweave'],
     shortDescription:
       'Thick architectural braided-rib basketweave jute offering warm tactile structure underfoot.',
     fullDescription:
@@ -711,9 +711,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-jut-04',
     slug: 'ivory-diamond-band-flatweave-jute-rug',
-    name: 'Ivory Diamond Band Flatweave Jute Rug',
-    category: 'Flatweave Rugs',
-    categories: ['Jute Rugs', 'Natural Fibre Rugs', 'Geometric Rugs', 'Cotton Rugs'],
+    name: 'Ivory Diamond Band Flatweave',
+    category: 'Flatweave',
+    categories: ['Jute', 'Natural Fibre', 'Geometric', 'Cotton'],
     shortDescription:
       'Handwoven natural jute dhurrie featuring stepped ivory diamond bands and crisp twisted white warp fringes.',
     fullDescription:
@@ -736,9 +736,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-jut-05',
     slug: 'teal-grid-lattice-flatweave-jute-rug',
-    name: 'Teal Grid Lattice Flatweave Jute Rug',
-    category: 'Flatweave Rugs',
-    categories: ['Jute Rugs', 'Natural Fibre Rugs', 'Cotton Rugs', 'Geometric Rugs'],
+    name: 'Teal Grid Lattice Flatweave',
+    category: 'Flatweave',
+    categories: ['Jute', 'Natural Fibre', 'Cotton', 'Geometric'],
     shortDescription:
       'Clean intersecting teal-green geometric grid lines with crisp white square junctions across natural jute.',
     fullDescription:
@@ -762,9 +762,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-jut-06',
     slug: 'ivory-boucle-diamond-trellis-natural-rug',
-    name: 'Ivory Bouclé Diamond Trellis Natural Rug',
-    category: 'Natural Fibre Rugs',
-    categories: ['Jute Rugs', 'Flatweave Rugs', 'Cotton Rugs', 'Geometric Rugs'],
+    name: 'Ivory Bouclé Diamond Trellis',
+    category: 'Natural Fibre',
+    categories: ['Jute', 'Flatweave', 'Cotton', 'Geometric'],
     shortDescription:
       'Raised creamy cotton-bouclé diamond trellis woven across a textural natural jute ground without fringes.',
     fullDescription:
@@ -787,9 +787,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-jut-07',
     slug: 'scalloped-edge-rectangular-jute-rug',
-    name: 'Scalloped Edge Rectangular Jute Rug',
-    category: 'Jute Rugs',
-    categories: ['Natural Fibre Rugs', 'Custom Rugs'],
+    name: 'Scalloped Edge Rectangular (2\' × 3\')',
+    category: 'Jute',
+    categories: ['Natural Fibre', 'Custom'],
     shortDescription:
       'Hand-braided rectangular jute rug with artisanal semi-circular scalloped border (including 2\' × 3\' format).',
     fullDescription:
@@ -809,9 +809,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-jut-08',
     slug: 'scalloped-half-moon-jute-entry-rug',
-    name: 'Scalloped Half-Moon Jute Rug (22" × 42")',
-    category: 'Jute Rugs',
-    categories: ['Natural Fibre Rugs', 'Custom Rugs'],
+    name: 'Scalloped Half-Moon (22" × 42")',
+    category: 'Jute',
+    categories: ['Natural Fibre', 'Custom'],
     shortDescription:
       'Curved semi-circular jute mat edged in signature braided scallops in 22" × 42" doormat and vanity sizing.',
     fullDescription:
@@ -835,9 +835,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-pre-01',
     slug: 'midnight-suzani-botanical-round-rug',
-    name: 'Midnight Suzani Botanical Round Rug',
-    category: 'Wool Rugs',
-    categories: ['Hand-Tufted Rugs', 'Contemporary Rugs', 'Custom Rugs'],
+    name: 'Midnight Suzani Botanical Round',
+    category: 'Wool',
+    categories: ['Hand-Tufted', 'Contemporary', 'Custom'],
     shortDescription:
       'Circular deep charcoal-black wool ground alive with vibrant folk-botanical Suzani blooms in plum, coral, chartreuse, and sky blue.',
     fullDescription:
@@ -863,9 +863,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-pre-02',
     slug: 'cream-suzani-botanical-round-rug',
-    name: 'Cream Suzani Botanical Round Rug',
-    category: 'Wool Rugs',
-    categories: ['Hand-Tufted Rugs', 'Contemporary Rugs', 'Custom Rugs'],
+    name: 'Cream Suzani Botanical Round',
+    category: 'Wool',
+    categories: ['Hand-Tufted', 'Contemporary', 'Custom'],
     shortDescription:
       'Luminous warm ivory circular rug hand-tufted with joyful Suzani botanical flourishes in berry, ochre, turquoise, and violet.',
     fullDescription:
@@ -891,9 +891,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-pre-03',
     slug: 'glacier-blue-plush-diamond-square-rug',
-    name: 'Glacier Blue Plush Diamond Square Rug',
-    category: 'Wool Rugs',
-    categories: ['Hand-Tufted Rugs', 'Contemporary Rugs'],
+    name: 'Glacier Blue Plush Diamond Square',
+    category: 'Wool',
+    categories: ['Hand-Tufted', 'Contemporary'],
     shortDescription:
       'Ultra-tactile ice-blue shag/plush square rug punctuated by a subtle tone-on-tone diamond inset and four ivory accents.',
     fullDescription:
@@ -916,9 +916,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-pre-04',
     slug: 'noir-botanical-leaf-graphic-rug',
-    name: 'Noir & Ivory Leaf Graphic Botanical Rug',
-    category: 'Contemporary Rugs',
-    categories: ['Modern Rugs', 'Wool Rugs', 'Hand-Tufted Rugs'],
+    name: 'Noir & Ivory Leaf Botanical',
+    category: 'Contemporary',
+    categories: ['Modern', 'Wool', 'Hand-Tufted'],
     shortDescription:
       'High-contrast botanical palm-leaf silhouettes sculpted in deep jet black and soft textured cream with fringed ends.',
     fullDescription:
@@ -941,9 +941,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-pre-05',
     slug: 'midnight-peony-botanical-wool-rug',
-    name: 'Midnight Peony Botanical Wool Rug',
-    category: 'Contemporary Rugs',
-    categories: ['Wool Rugs', 'Hand-Tufted Rugs'],
+    name: 'Midnight Peony Botanical',
+    category: 'Contemporary',
+    categories: ['Wool', 'Hand-Tufted'],
     shortDescription:
       'Lush oversized tea roses, dahlias, and sage foliage in terracotta clay and antique cream on an ink-black ground.',
     fullDescription:
@@ -971,9 +971,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-trd-01',
     slug: 'crimson-ivory-heriz-botanical-rug',
-    name: 'Crimson & Ivory Heriz Botanical Rug',
-    category: 'Traditional Rugs',
-    categories: ['Hand-Knotted Rugs', 'Wool Rugs'],
+    name: 'Crimson & Ivory Heriz Botanical',
+    category: 'Traditional',
+    categories: ['Hand-Knotted', 'Wool'],
     shortDescription:
       'Warm madder crimson field anchored by classical stylised medallions and a generous ivory turtle-vine border.',
     fullDescription:
@@ -997,9 +997,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-trd-02',
     slug: 'royal-navy-madder-tabriz-floral-carpet',
-    name: 'Royal Navy & Madder Tabriz Floral Carpet',
-    category: 'Hand-Knotted Rugs',
-    categories: ['Traditional Rugs', 'Wool Rugs', 'Luxury Hotel Carpets'],
+    name: 'Royal Navy & Madder Tabriz Floral',
+    category: 'Hand-Knotted',
+    categories: ['Traditional', 'Wool', 'Luxury Hotel'],
     shortDescription:
       'Grand midnight navy floral trellis carpet bordered in warm burgundy crimson, antique champagne, and fringed warp ends.',
     fullDescription:
@@ -1024,9 +1024,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-trd-03',
     slug: 'parchment-burgundy-heritage-vine-rug',
-    name: 'Parchment & Burgundy Heritage Vine Rug',
-    category: 'Traditional Rugs',
-    categories: ['Hand-Knotted Rugs', 'Wool Rugs'],
+    name: 'Parchment & Burgundy Heritage Vine',
+    category: 'Traditional',
+    categories: ['Hand-Knotted', 'Wool'],
     shortDescription:
       'Light limestone-cream central garden of olive and dusty rose floral palmettes framed in deep wine burgundy.',
     fullDescription:
@@ -1051,9 +1051,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-trd-04',
     slug: 'navy-taupe-medallion-heritage-rug',
-    name: 'Navy & Warm Taupe Medallion Heritage Rug',
-    category: 'Traditional Rugs',
-    categories: ['Hand-Knotted Rugs', 'Wool Rugs'],
+    name: 'Navy & Warm Taupe Medallion',
+    category: 'Traditional',
+    categories: ['Hand-Knotted', 'Wool'],
     shortDescription:
       'Stepped floral central medallion on soft limestone cream and taupe stones framed by a classic indigo navy border.',
     fullDescription:
@@ -1077,9 +1077,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-trd-05',
     slug: 'porcelain-ivory-indigo-oval-heritage-rug',
-    name: 'Porcelain Ivory & Indigo Oval Heritage Rug',
-    category: 'Traditional Rugs',
-    categories: ['Hand-Knotted Rugs', 'Wool Rugs', 'Custom Rugs'],
+    name: 'Porcelain Ivory & Indigo Oval',
+    category: 'Traditional',
+    categories: ['Hand-Knotted', 'Wool', 'Custom'],
     shortDescription:
       'Curved oval Persian floral carpet combining an airy porcelain ivory ground with an indigo and terracotta border.',
     fullDescription:
@@ -1104,9 +1104,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-trd-06',
     slug: 'camel-powder-blue-medallion-rug',
-    name: 'Camel & Powder-Blue Classical Medallion Rug',
-    category: 'Traditional Rugs',
-    categories: ['Hand-Knotted Rugs', 'Wool Rugs'],
+    name: 'Camel & Powder-Blue Medallion',
+    category: 'Traditional',
+    categories: ['Hand-Knotted', 'Wool'],
     shortDescription:
       'Soft warm camel wool ground with delicate leafy tendrils surrounded by a serene French powder-blue floral border.',
     fullDescription:
@@ -1130,9 +1130,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-trd-07',
     slug: 'royal-crimson-indigo-step-medallion-rug',
-    name: 'Royal Crimson & Indigo Step-Medallion Rug',
-    category: 'Traditional Rugs',
-    categories: ['Hand-Knotted Rugs', 'Wool Rugs', 'Luxury Hotel Carpets'],
+    name: 'Royal Crimson & Indigo Step-Medallion',
+    category: 'Traditional',
+    categories: ['Hand-Knotted', 'Wool', 'Luxury Hotel'],
     shortDescription:
       'Crisp stepped diamond medallion in royal madder red, champagne gold, and bone ivory framed by a navy guard border.',
     fullDescription:
@@ -1156,9 +1156,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-trd-08',
     slug: 'obsidian-terracotta-indo-oushak-carpet',
-    name: 'Obsidian & Terracotta Indo-Oushak Carpet',
-    category: 'Hand-Knotted Rugs',
-    categories: ['Traditional Rugs', 'Wool Rugs', 'Luxury Hotel Carpets'],
+    name: 'Obsidian & Terracotta Indo-Oushak',
+    category: 'Hand-Knotted',
+    categories: ['Traditional', 'Wool', 'Luxury Hotel'],
     shortDescription:
       'Open-scale Oushak floral vines in wheat gold, dusty sage, and cream floating across an obsidian black core with crimson border.',
     fullDescription:
@@ -1182,9 +1182,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-trd-09',
     slug: 'sage-ivory-indo-oushak-carpet',
-    name: 'Sage & Ivory Indo-Oushak Carpet',
-    category: 'Hand-Knotted Rugs',
-    categories: ['Traditional Rugs', 'Wool Rugs'],
+    name: 'Sage & Ivory Indo-Oushak',
+    category: 'Hand-Knotted',
+    categories: ['Traditional', 'Wool'],
     shortDescription:
       'Sun-washed eucalyptus sage field paired with soft ivory floral border and muted coral, gold, and charcoal motifs.',
     fullDescription:
@@ -1209,9 +1209,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-trd-10',
     slug: 'heirloom-sage-antique-gold-botanical-carpet',
-    name: 'Heirloom Sage & Antique Gold Botanical Carpet',
-    category: 'Traditional Rugs',
-    categories: ['Hand-Knotted Rugs', 'Wool Rugs', 'Luxury Hotel Carpets'],
+    name: 'Heirloom Sage & Antique Gold',
+    category: 'Traditional',
+    categories: ['Hand-Knotted', 'Wool', 'Luxury Hotel'],
     shortDescription:
       'Softly abrash misty sage field framed by a golden ochre floral border and whisper-quiet vintage symmetry.',
     fullDescription:
@@ -1234,9 +1234,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-trd-11',
     slug: 'forest-bird-botanical-crimson-tapestry-rug',
-    name: 'Forest Bird & Botanical Crimson Tapestry Rug',
-    category: 'Traditional Rugs',
-    categories: ['Hand-Knotted Rugs', 'Wool Rugs'],
+    name: 'Forest Bird & Botanical Crimson Tapestry',
+    category: 'Traditional',
+    categories: ['Hand-Knotted', 'Wool'],
     shortDescription:
       'Arts-and-Crafts inspired woodland tapestry featuring facing songbirds, acanthus leaves, and floral medallions on deep crimson.',
     fullDescription:
@@ -1260,9 +1260,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-trd-12',
     slug: 'architectural-patchwork-medallion-botanical-carpet',
-    name: 'Architectural Patchwork Medallion Botanical Carpet',
-    category: 'Traditional Rugs',
-    categories: ['Wool Rugs', 'Contemporary Rugs', 'Custom Rugs'],
+    name: 'Architectural Patchwork Medallion',
+    category: 'Traditional',
+    categories: ['Wool', 'Contemporary', 'Custom'],
     shortDescription:
       'Curated patchwork panels uniting diverse antique floral medallions in moss sage, peach clay, slate blue, and ivory.',
     fullDescription:
@@ -1291,9 +1291,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-oge-01',
     slug: 'espresso-damask-ogee-carpet',
-    name: 'Espresso Damask Ogee Carpet',
-    category: 'Traditional Rugs',
-    categories: ['Wool Rugs', 'Hand-Tufted Rugs', 'Luxury Hotel Carpets'],
+    name: 'Espresso Damask Ogee',
+    category: 'Traditional',
+    categories: ['Wool', 'Hand-Tufted', 'Luxury Hotel'],
     shortDescription:
       'Deep espresso brown lattice framing ornamental damask ogee medallions in terracotta, slate blue, antique gold, and stone.',
     fullDescription:
@@ -1317,9 +1317,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-oge-02',
     slug: 'silver-slate-damask-ogee-carpet',
-    name: 'Silver Slate Damask Ogee Carpet',
-    category: 'Traditional Rugs',
-    categories: ['Wool Rugs', 'Contemporary Rugs', 'Luxury Hotel Carpets'],
+    name: 'Silver Slate Damask Ogee',
+    category: 'Traditional',
+    categories: ['Wool', 'Contemporary', 'Luxury Hotel'],
     shortDescription:
       'Cool pewter-silver lattice setting off crisp damask ogee medallions in paprika red, sage green, and golden ochre.',
     fullDescription:
@@ -1343,9 +1343,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-oge-03',
     slug: 'duck-egg-sand-damask-ogee-carpet',
-    name: 'Duck-Egg & Sand Damask Ogee Carpet',
-    category: 'Traditional Rugs',
-    categories: ['Wool Rugs', 'Contemporary Rugs', 'Luxury Hotel Carpets'],
+    name: 'Duck-Egg & Sand Damask Ogee',
+    category: 'Traditional',
+    categories: ['Wool', 'Contemporary', 'Luxury Hotel'],
     shortDescription:
       'Airy coastal duck-egg blue field framing ornamental ogee medallions in warm sand, biscuit beige, and espresso.',
     fullDescription:
@@ -1369,9 +1369,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-oge-04',
     slug: 'taupe-wine-damask-ogee-carpet',
-    name: 'Taupe & Wine Damask Ogee Carpet',
-    category: 'Traditional Rugs',
-    categories: ['Wool Rugs', 'Contemporary Rugs', 'Luxury Hotel Carpets'],
+    name: 'Taupe & Wine Damask Ogee',
+    category: 'Traditional',
+    categories: ['Wool', 'Contemporary', 'Luxury Hotel'],
     shortDescription:
       'Warm mushroom-taupe field cradling classic floral ogee medallions in wine crimson, olive leaf, slate, and cream.',
     fullDescription:
@@ -1399,9 +1399,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-geo-01',
     slug: 'taupe-chalk-tribal-chevron-fringed-rug',
-    name: 'Taupe & Chalk Tribal Chevron Fringed Rug',
-    category: 'Geometric Rugs',
-    categories: ['Wool Rugs', 'Traditional Rugs', 'Flatweave Rugs'],
+    name: 'Taupe & Chalk Tribal Chevron',
+    category: 'Geometric',
+    categories: ['Wool', 'Traditional', 'Flatweave'],
     shortDescription:
       'Softly heathered earthy taupe rug woven with hand-drawn ivory chevrons and geometric tribal bands, edged in cotton fringe.',
     fullDescription:
@@ -1424,9 +1424,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-geo-02',
     slug: 'terracotta-sage-desert-kilim-rug',
-    name: 'Terracotta & Sage Desert Kilim Rug',
-    category: 'Flatweave Rugs',
-    categories: ['Cotton Rugs', 'Natural Fibre Rugs', 'Traditional Rugs', 'Geometric Rugs'],
+    name: 'Terracotta & Sage Desert Kilim',
+    category: 'Flatweave',
+    categories: ['Cotton', 'Natural Fibre', 'Traditional', 'Geometric'],
     shortDescription:
       'Handwoven desert kilim bursting with stepped diamond medallions and arrow stripes in terracotta, pine green, ochre, and charcoal.',
     fullDescription:
@@ -1452,9 +1452,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-geo-03',
     slug: 'taupe-ivory-labyrinth-fretwork-rug',
-    name: 'Taupe & Ivory Labyrinth Fretwork Rug',
-    category: 'Geometric Rugs',
-    categories: ['Wool Rugs', 'Contemporary Rugs', 'Hand-Knotted Rugs'],
+    name: 'Taupe & Ivory Labyrinth Fretwork',
+    category: 'Geometric',
+    categories: ['Wool', 'Contemporary', 'Hand-Knotted'],
     shortDescription:
       'High-low relief fretwork ribbons in shimmering pearl ivory floating over a horizontal flatwoven taupe ground.',
     fullDescription:
@@ -1476,9 +1476,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-geo-04',
     slug: 'checkerboard-terracotta-architectural-border-rug',
-    name: 'Checkerboard & Terracotta Architectural Border Rug',
-    category: 'Contemporary Rugs',
-    categories: ['Geometric Rugs', 'Cotton Rugs', 'Flatweave Rugs', 'Custom Rugs'],
+    name: 'Checkerboard & Terracotta Border',
+    category: 'Contemporary',
+    categories: ['Geometric', 'Cotton', 'Flatweave', 'Custom'],
     shortDescription:
       'Warm sand-stone centre field framed by tiered borders of jet checkerboard squares, diagonal chevrons, and terracotta triangles.',
     fullDescription:
@@ -1503,9 +1503,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-geo-05',
     slug: 'terracotta-labyrinth-olive-diamond-border-rug',
-    name: 'Terracotta Labyrinth & Olive Diamond Border Rug',
-    category: 'Geometric Rugs',
-    categories: ['Contemporary Rugs', 'Flatweave Rugs', 'Wool Rugs'],
+    name: 'Terracotta Labyrinth & Olive Border',
+    category: 'Geometric',
+    categories: ['Contemporary', 'Flatweave', 'Wool'],
     shortDescription:
       'Intricate terracotta-and-ivory micro-labyrinth field framed inside an olive green tribal diamond border.',
     fullDescription:
@@ -1529,9 +1529,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-geo-06',
     slug: 'mineral-sage-diamond-medallion-tile-carpet',
-    name: 'Mineral & Sage Diamond Medallion Tile Carpet',
-    category: 'Geometric Rugs',
-    categories: ['Traditional Rugs', 'Wool Rugs', 'Luxury Hotel Carpets'],
+    name: 'Mineral & Sage Diamond Tile',
+    category: 'Geometric',
+    categories: ['Traditional', 'Wool', 'Luxury Hotel'],
     shortDescription:
       'Interlocking scalloped diamond medallions in mineral teal-blue, dark olive, lavender slate, and warm ochre gold.',
     fullDescription:
@@ -1555,9 +1555,9 @@ export const RUG_PRODUCTS: RugProduct[] = [
   {
     id: 'orn-hos-01',
     slug: 'grand-hospitality-crimson-gold-medallion-runner',
-    name: 'Grand Hospitality Crimson & Gold Medallion Runner',
-    category: 'Luxury Hotel Carpets',
-    categories: ['Traditional Rugs', 'Custom Rugs', 'Wool Rugs'],
+    name: 'Grand Hospitality Crimson & Gold Runner',
+    category: 'Luxury Hotel',
+    categories: ['Traditional', 'Custom', 'Wool'],
     shortDescription:
       'Monumental deep crimson hotel runner featuring repeating circular medallions, Baroque scrollwork, and an antique gold frame.',
     fullDescription:

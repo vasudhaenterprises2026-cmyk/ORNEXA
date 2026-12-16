@@ -20,7 +20,7 @@ const PAGE_SEO: Record<PageRoute, {title: string; description: string}> = {
   collections: {
     title: 'Collections & Catalogue | ORNEXA',
     description:
-      'Explore Wool, Hand-Knotted, Hand-Tufted, Modern, Traditional, Contemporary, Cotton, Jute, Natural Fibre, Flatweave, Geometric, Custom Rugs and Luxury Hotel Carpets.',
+      'Explore Wool, Hand-Knotted, Hand-Tufted, Modern, Traditional, Contemporary, Cotton, Jute, Natural Fibre, Flatweave, Geometric, Custom, and Luxury Hotel collections.',
   },
   product: {
     title: 'Product Details | ORNEXA',

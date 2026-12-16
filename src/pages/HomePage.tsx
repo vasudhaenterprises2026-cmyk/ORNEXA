@@ -119,8 +119,8 @@ export function HomePage({
                 Shop By Collection
               </h2>
               <p className="mt-3 text-base leading-relaxed text-[#66615B]">
-                Thirteen thoughtfully curated rug and carpet collections spanning classic craft,
-                contemporary minimalism, natural fibres, and custom hospitality interiors.
+                Thirteen thoughtfully curated collections spanning classic craft, contemporary
+                minimalism, natural fibres, and custom hospitality interiors.
               </p>
             </div>
             <button

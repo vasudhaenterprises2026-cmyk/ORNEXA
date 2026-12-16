@@ -1,5 +1,6 @@
-import {AlertCircle, ArrowRight, Check, CheckCircle2, Copy, MessageSquare} from 'lucide-react';
+import {AlertCircle, ArrowRight, Check, CheckCircle2, Copy, MessageSquare, Phone} from 'lucide-react';
 import {useEffect, useState, type FormEvent} from 'react';
+import {BrandLogo} from '../components/BrandLogo';
 import type {PageRoute} from '../types';
 
 interface ContactPageProps {
@@ -9,15 +10,15 @@ interface ContactPageProps {
 interface PublicConfig {
   businessEmailDisplay: string;
   officeAddressDisplay: string;
-  whatsappDisplay: string;
+  phoneNumbersDisplay: string;
 }
 
 export function ContactPage({onNavigate}: ContactPageProps) {
   const [config, setConfig] = useState<PublicConfig>({
     businessEmailDisplay: 'ornexarugs@gmail.com',
     officeAddressDisplay:
-      'Acharaya Complex, 2nd Floor, ICICI Bank, Chembur, Mumbai 400072, India',
-    whatsappDisplay: 'WhatsApp Placeholder — Configure Official ORNEXA WhatsApp',
+      'Acharaya Commercial Complex, 2nd Floor, Office No. 225, Near ICICI Bank, Chembur, Mumbai 400074, India',
+    phoneNumbersDisplay: '9619001111 / 9115156666',
   });
 
   const [fullName, setFullName] = useState('');
@@ -40,7 +41,8 @@ export function ContactPage({onNavigate}: ContactPageProps) {
           setConfig((prev) => ({
             businessEmailDisplay: data.businessEmailDisplay || prev.businessEmailDisplay,
             officeAddressDisplay: data.officeAddressDisplay || prev.officeAddressDisplay,
-            whatsappDisplay: data.whatsappDisplay || prev.whatsappDisplay,
+            phoneNumbersDisplay:
+              data.phoneNumbersDisplay || data.whatsappDisplay || prev.phoneNumbersDisplay,
           }));
         }
       })
@@ -124,10 +126,10 @@ export function ContactPage({onNavigate}: ContactPageProps) {
         <div className="space-y-6 lg:col-span-5">
           <div className="bg-[#F6F4F0] p-8 space-y-6">
             <dl className="space-y-4 text-sm">
-              <div className="border-b border-[#E5E1D8] pb-3">
-                <dt className="text-xs uppercase tracking-[0.08em] text-[#66615B]">Brand</dt>
-                <dd className="mt-1 font-serif text-2xl font-medium text-[#1A1918]">
-                  ORNEXA
+              <div className="border-b border-[#E5E1D8] pb-4">
+                <dt className="sr-only">Brand</dt>
+                <dd>
+                  <BrandLogo variant="lockup" className="w-36" />
                 </dd>
               </div>
               <div className="border-b border-[#E5E1D8] pb-3">
@@ -152,37 +154,103 @@ export function ContactPage({onNavigate}: ContactPageProps) {
                 </dd>
               </div>
               <div>
-                <dt className="text-xs uppercase tracking-[0.08em] text-[#66615B]">WhatsApp</dt>
-                <dd className="mt-1 text-sm text-[#1A1918]">{config.whatsappDisplay}</dd>
+                <dt className="text-xs uppercase tracking-[0.08em] text-[#66615B]">
+                  Phone &amp; WhatsApp
+                </dt>
+                <dd className="mt-2 space-y-2.5 text-sm text-[#1A1918] tabular-nums">
+                  {config.phoneNumbersDisplay
+                    .split('/')
+                    .map((num) => num.trim())
+                    .filter(Boolean)
+                    .map((num) => {
+                      const digits = num.replace(/\D/g, '');
+                      const e164 = digits.length === 10 ? `91${digits}` : digits;
+                      const encodedText = encodeURIComponent(whatsappTemplate);
+                      return (
+                        <div
+                          key={num}
+                          className="flex flex-wrap items-center justify-between gap-2"
+                        >
+                          <a
+                            href={`tel:+${e164}`}
+                            className="font-medium underline decoration-[#D4CFC7] underline-offset-4 hover:decoration-[#1A1918] transition-colors"
+                          >
+                            +91 {num}
+                          </a>
+                          <div className="flex items-center gap-3 text-xs">
+                            <a
+                              href={`tel:+${e164}`}
+                              className="inline-flex items-center gap-1 border border-[#D4CFC7] bg-white px-2.5 py-1 text-[#1A1918] transition-colors hover:border-[#1A1918]"
+                            >
+                              <Phone className="h-3 w-3" aria-hidden="true" />
+                              <span>Call</span>
+                            </a>
+                            <a
+                              href={`https://wa.me/${e164}?text=${encodedText}`}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1 border border-[#D4CFC7] bg-white px-2.5 py-1 text-[#1A1918] transition-colors hover:border-[#1A1918]"
+                            >
+                              <MessageSquare className="h-3 w-3" aria-hidden="true" />
+                              <span>WhatsApp</span>
+                            </a>
+                          </div>
+                        </div>
+                      );
+                    })}
+                </dd>
               </div>
             </dl>
 
             <div className="bg-white p-5">
               <span className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.08em] text-[#1A1918]">
                 <MessageSquare className="h-4 w-4 text-[#66615B]" aria-hidden="true" />
-                <span>WhatsApp Contact Integration Placeholder</span>
+                <span>Direct WhatsApp &amp; Quick Enquiry</span>
               </span>
               <p className="mt-2 text-xs leading-relaxed text-[#66615B]">
-                Ready to link with your official WhatsApp Business number. Copy an introductory
-                message template below:
+                Start a WhatsApp conversation directly with our office or copy an introductory
+                message:
               </p>
-              <button
-                type="button"
-                onClick={copyWhatsappTemplate}
-                className="mt-3 inline-flex min-h-[38px] items-center gap-2 border border-[#D4CFC7] px-3.5 py-1.5 text-xs font-medium text-[#1A1918] hover:border-[#1A1918]"
-              >
-                {copiedWhatsappDraft ? (
-                  <>
-                    <Check className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>Template Copied</span>
-                  </>
-                ) : (
-                  <>
-                    <Copy className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>Copy WhatsApp Text</span>
-                  </>
-                )}
-              </button>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {config.phoneNumbersDisplay
+                  .split('/')
+                  .map((num) => num.trim())
+                  .filter(Boolean)
+                  .map((num) => {
+                    const digits = num.replace(/\D/g, '');
+                    const e164 = digits.length === 10 ? `91${digits}` : digits;
+                    const encodedText = encodeURIComponent(whatsappTemplate);
+                    return (
+                      <a
+                        key={`wa-${num}`}
+                        href={`https://wa.me/${e164}?text=${encodedText}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex min-h-[38px] items-center gap-1.5 border border-[#1A1918] bg-[#1A1918] px-3.5 py-1.5 text-xs font-medium text-white transition-colors hover:bg-[#33312F]"
+                      >
+                        <MessageSquare className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span className="tabular-nums">WhatsApp {num}</span>
+                      </a>
+                    );
+                  })}
+                <button
+                  type="button"
+                  onClick={copyWhatsappTemplate}
+                  className="inline-flex min-h-[38px] items-center gap-2 border border-[#D4CFC7] px-3.5 py-1.5 text-xs font-medium text-[#1A1918] hover:border-[#1A1918]"
+                >
+                  {copiedWhatsappDraft ? (
+                    <>
+                      <Check className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Message Copied</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Copy Enquiry Text</span>
+                    </>
+                  )}
+                </button>
+              </div>
             </div>
 
             <button

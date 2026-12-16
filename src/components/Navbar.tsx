@@ -1,5 +1,6 @@
 import {Menu, X} from 'lucide-react';
 import {useState} from 'react';
+import {BrandLogo} from './BrandLogo';
 import type {PageRoute} from '../types';
 
 interface NavbarProps {
@@ -22,16 +23,17 @@ export function Navbar({currentPage, onNavigate, onOpenCatalogueAll}: NavbarProp
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#EAE7E0] bg-white/95 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
         <a
           href="#home"
           onClick={(e) => {
             e.preventDefault();
             handleLink('home');
           }}
-          className="font-serif text-xl font-semibold tracking-[0.16em] text-[#1A1918] whitespace-nowrap shrink-0 transition-colors hover:text-[#66615B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1A1918]"
+          aria-label="ORNEXA Home"
+          className="whitespace-nowrap shrink-0 transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1A1918]"
         >
-          ORNEXA
+          <BrandLogo variant="navbar" />
         </a>
 
         <nav
