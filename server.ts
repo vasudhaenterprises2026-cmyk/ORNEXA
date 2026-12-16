@@ -131,8 +131,10 @@ async function startServer() {
   app.get('/api/config/public', (_req: Request, res: Response) => {
     res.json({
       businessEmailDisplay:
-        process.env.PUBLIC_BUSINESS_EMAIL_PLACEHOLDER?.trim() ||
-        'Business Email Placeholder — Configure Official ORNEXA Trade Email',
+        process.env.PUBLIC_BUSINESS_EMAIL_PLACEHOLDER?.trim() || 'ornexarugs@gmail.com',
+      officeAddressDisplay:
+        process.env.PUBLIC_OFFICE_ADDRESS?.trim() ||
+        'Acharaya Complex, 2nd Floor, ICICI Bank, Chembur, Mumbai 400072, India',
       whatsappDisplay:
         process.env.PUBLIC_WHATSAPP_PLACEHOLDER?.trim() ||
         'WhatsApp Placeholder — Configure Official ORNEXA WhatsApp',

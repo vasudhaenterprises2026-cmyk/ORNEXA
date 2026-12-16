@@ -13,17 +13,17 @@ interface HomePageProps {
 const LIFESTYLE_SPACES = [
   {
     title: 'Living Spaces',
-    caption: 'Hand-knotted wool rugs bringing calm warmth to modern living rooms.',
+    caption: 'Contoured modern wool rugs bringing calm architectural warmth to living rooms.',
     image: IMAGES.minimalistLiving,
   },
   {
     title: 'Private Bedrooms',
-    caption: 'Plush natural fibres crafted for quiet comfort underfoot.',
+    caption: 'Softly gradated ombre textures woven for serene underfoot comfort.',
     image: IMAGES.bedroomWool,
   },
   {
     title: 'Hospitality & Suites',
-    caption: 'Custom luxury carpets tailored for boutique hotels and lounges.',
+    caption: 'Custom medallion runners and suite carpets tailored for boutique hotels and corridors.',
     image: IMAGES.hospitalitySuite,
   },
 ];
@@ -290,7 +290,7 @@ export function HomePage({
           <div className="aspect-[4/3] overflow-hidden lg:col-span-6">
             <SafeImage
               src={IMAGES.closeupTexture}
-              alt="Close-up of ORNEXA handwoven wool pile, cotton flatweave, and braided jute"
+              alt="Tonal swatches of ORNEXA handloom carpets in chocolate, charcoal, sand beige, olive green, and terracotta"
               className="h-full w-full object-cover"
             />
           </div>

@@ -168,6 +168,7 @@ export default function App() {
 
         {currentPage === 'product' && (
           <ProductDetailPage
+            key={selectedProduct.id}
             product={selectedProduct}
             onBackToCollections={() => navigate('collections')}
             onEnquireProduct={handleEnquireQuote}

@@ -8,12 +8,15 @@ interface ContactPageProps {
 
 interface PublicConfig {
   businessEmailDisplay: string;
+  officeAddressDisplay: string;
   whatsappDisplay: string;
 }
 
 export function ContactPage({onNavigate}: ContactPageProps) {
   const [config, setConfig] = useState<PublicConfig>({
-    businessEmailDisplay: 'Business Email Placeholder — Configure Official ORNEXA Trade Email',
+    businessEmailDisplay: 'ornexarugs@gmail.com',
+    officeAddressDisplay:
+      'Acharaya Complex, 2nd Floor, ICICI Bank, Chembur, Mumbai 400072, India',
     whatsappDisplay: 'WhatsApp Placeholder — Configure Official ORNEXA WhatsApp',
   });
 
@@ -33,11 +36,12 @@ export function ContactPage({onNavigate}: ContactPageProps) {
     fetch('/api/config/public')
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
-        if (data?.businessEmailDisplay && data?.whatsappDisplay) {
-          setConfig({
-            businessEmailDisplay: data.businessEmailDisplay,
-            whatsappDisplay: data.whatsappDisplay,
-          });
+        if (data?.businessEmailDisplay) {
+          setConfig((prev) => ({
+            businessEmailDisplay: data.businessEmailDisplay || prev.businessEmailDisplay,
+            officeAddressDisplay: data.officeAddressDisplay || prev.officeAddressDisplay,
+            whatsappDisplay: data.whatsappDisplay || prev.whatsappDisplay,
+          }));
         }
       })
       .catch(() => {});
@@ -127,14 +131,25 @@ export function ContactPage({onNavigate}: ContactPageProps) {
                 </dd>
               </div>
               <div className="border-b border-[#E5E1D8] pb-3">
-                <dt className="text-xs uppercase tracking-[0.08em] text-[#66615B]">Country</dt>
-                <dd className="mt-1 font-medium text-[#1A1918]">India</dd>
+                <dt className="text-xs uppercase tracking-[0.08em] text-[#66615B]">
+                  Office Address
+                </dt>
+                <dd className="mt-1 text-sm leading-relaxed text-[#1A1918]">
+                  {config.officeAddressDisplay}
+                </dd>
               </div>
               <div className="border-b border-[#E5E1D8] pb-3">
                 <dt className="text-xs uppercase tracking-[0.08em] text-[#66615B]">
                   Business Email
                 </dt>
-                <dd className="mt-1 text-sm text-[#1A1918]">{config.businessEmailDisplay}</dd>
+                <dd className="mt-1 text-sm text-[#1A1918]">
+                  <a
+                    href={`mailto:${config.businessEmailDisplay}`}
+                    className="underline decoration-[#D4CFC7] underline-offset-4 hover:decoration-[#1A1918] transition-colors"
+                  >
+                    {config.businessEmailDisplay}
+                  </a>
+                </dd>
               </div>
               <div>
                 <dt className="text-xs uppercase tracking-[0.08em] text-[#66615B]">WhatsApp</dt>

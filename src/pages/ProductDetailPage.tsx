@@ -185,6 +185,12 @@ export function ProductDetailPage({
           </div>
 
           <dl className="divide-y divide-[#EAE7E0] border-y border-[#EAE7E0] text-sm">
+            {product.designCode && (
+              <div className="flex justify-between gap-4 py-3">
+                <dt className="text-[#66615B]">Design Reference</dt>
+                <dd className="text-right font-medium text-[#1A1918]">{product.designCode}</dd>
+              </div>
+            )}
             <div className="flex justify-between gap-4 py-3">
               <dt className="text-[#66615B]">Material</dt>
               <dd className="text-right font-medium text-[#1A1918]">{product.material}</dd>
@@ -193,6 +199,18 @@ export function ProductDetailPage({
               <dt className="text-[#66615B]">Technique</dt>
               <dd className="text-right font-medium text-[#1A1918]">{product.technique}</dd>
             </div>
+            {product.shapeFormat && (
+              <div className="flex justify-between gap-4 py-3">
+                <dt className="text-[#66615B]">Shape / Format</dt>
+                <dd className="text-right font-medium text-[#1A1918]">{product.shapeFormat}</dd>
+              </div>
+            )}
+            {product.edgeFinish && (
+              <div className="flex justify-between gap-4 py-3">
+                <dt className="text-[#66615B]">Edge &amp; Border Finish</dt>
+                <dd className="text-right font-medium text-[#1A1918]">{product.edgeFinish}</dd>
+              </div>
+            )}
             <div className="flex justify-between gap-4 py-3">
               <dt className="text-[#66615B]">Customisation</dt>
               <dd className="text-right font-medium text-[#1A1918]">

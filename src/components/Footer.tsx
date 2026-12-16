@@ -28,6 +28,19 @@ export function Footer({onNavigate, onOpenCatalogueAll}: FooterProps) {
               Thoughtfully crafted rugs and carpets bringing warmth, character, and timeless elegance
               to residential, commercial, and hospitality interiors.
             </p>
+            <div className="pt-2 space-y-1.5 text-sm text-[#4A4640]">
+              <p>
+                <a
+                  href="mailto:ornexarugs@gmail.com"
+                  className="hover:text-[#1A1918] underline decoration-[#D4CFC7] underline-offset-4 transition-colors"
+                >
+                  ornexarugs@gmail.com
+                </a>
+              </p>
+              <p className="max-w-sm text-xs leading-relaxed text-[#66615B]">
+                Acharaya Complex, 2nd Floor, ICICI Bank, Chembur, Mumbai 400072, India
+              </p>
+            </div>
           </div>
 
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">

@@ -22,14 +22,18 @@ export function CollectionsPage({
   const filteredProducts = useMemo(() => {
     return RUG_PRODUCTS.filter((product) => {
       const matchesCategory =
-        selectedCategory === 'All' || product.category === selectedCategory;
+        selectedCategory === 'All' ||
+        product.category === selectedCategory ||
+        Boolean(product.categories?.includes(selectedCategory));
       const q = searchQuery.trim().toLowerCase();
       const matchesQuery =
         !q ||
         product.name.toLowerCase().includes(q) ||
         product.category.toLowerCase().includes(q) ||
+        (product.designCode && product.designCode.toLowerCase().includes(q)) ||
         product.material.toLowerCase().includes(q) ||
-        product.technique.toLowerCase().includes(q);
+        product.technique.toLowerCase().includes(q) ||
+        product.shortDescription.toLowerCase().includes(q);
       return matchesCategory && matchesQuery;
     });
   }, [selectedCategory, searchQuery]);
@@ -132,7 +136,7 @@ export function CollectionsPage({
               type="button"
               onClick={() =>
                 onEnquireQuote({
-                  productName: 'Atelier Bespoke Custom Rug',
+                  productName: RUG_PRODUCTS[0]?.name || 'Custom Rug Specification',
                   customDesignRequirements: 'Custom design enquiry',
                 })
               }

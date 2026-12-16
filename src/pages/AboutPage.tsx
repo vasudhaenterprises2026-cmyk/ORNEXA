@@ -57,7 +57,7 @@ export function AboutPage({onNavigate, onEnquireQuote}: AboutPageProps) {
           <div className="aspect-[4/3] overflow-hidden lg:col-span-6">
             <SafeImage
               src={IMAGES.minimalistLiving}
-              alt="ORNEXA neutral hand-tufted wool rug inside a warm contemporary interior"
+              alt="ORNEXA contoured green hand-tufted rug inside a serene contemporary living space"
               className="h-full w-full object-cover"
             />
           </div>
@@ -152,7 +152,7 @@ export function AboutPage({onNavigate, onEnquireQuote}: AboutPageProps) {
           <div className="aspect-[4/3] overflow-hidden lg:col-span-5">
             <SafeImage
               src={IMAGES.bedroomWool}
-              alt="Luxury cream and sand wool rug beneath a minimalist linen bed"
+              alt="Sage meadow ombre fringed rug styled beneath a sunlit minimalist bed"
               className="h-full w-full object-cover"
             />
           </div>

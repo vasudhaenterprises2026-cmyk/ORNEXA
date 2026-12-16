@@ -39,6 +39,10 @@ export interface RugProduct {
   slug: string;
   name: string;
   category: CollectionCategory;
+  categories?: CollectionCategory[];
+  designCode?: string;
+  shapeFormat?: string;
+  edgeFinish?: string;
   shortDescription: string;
   fullDescription: string;
   galleryImages: string[];
