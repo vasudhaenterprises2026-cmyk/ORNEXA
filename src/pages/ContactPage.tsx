@@ -117,8 +117,8 @@ export function ContactPage({onNavigate}: ContactPageProps) {
           Contact Us
         </h1>
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#66615B]">
-          Reach out to ORNEXA for collection catalogues, bespoke project collaborations, or
-          wholesale quotations.
+          Reach out to ORNEXA &mdash; Manufacturer &amp; Exporter of handcrafted rugs and carpets
+          &mdash; for collection catalogues, bespoke project collaborations, or wholesale quotations.
         </p>
       </div>
 
@@ -134,10 +134,29 @@ export function ContactPage({onNavigate}: ContactPageProps) {
               </div>
               <div className="border-b border-[#E5E1D8] pb-3">
                 <dt className="text-xs uppercase tracking-[0.08em] text-[#66615B]">
+                  Company
+                </dt>
+                <dd className="mt-1 font-serif text-xl font-medium text-[#1A1918]">
+                  Onkar World Trade LLP
+                </dd>
+                <dd className="mt-0.5 text-xs font-medium tracking-[0.04em] text-[#66615B]">
+                  Manufacturer &amp; Exporter
+                </dd>
+              </div>
+              <div className="border-b border-[#E5E1D8] pb-3">
+                <dt className="text-xs uppercase tracking-[0.08em] text-[#66615B]">
                   Office Address
                 </dt>
                 <dd className="mt-1 text-sm leading-relaxed text-[#1A1918]">
                   {config.officeAddressDisplay}
+                </dd>
+              </div>
+              <div className="border-b border-[#E5E1D8] pb-3">
+                <dt className="text-xs uppercase tracking-[0.08em] text-[#66615B]">
+                  Manufacturing Unit
+                </dt>
+                <dd className="mt-1 text-sm leading-relaxed text-[#1A1918]">
+                  Bhadohi, Uttar Pradesh (UP), 221401, India
                 </dd>
               </div>
               <div className="border-b border-[#E5E1D8] pb-3">
